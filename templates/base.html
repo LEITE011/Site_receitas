@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../static/Receitas.css">
+    <link rel="stylesheet" href="../static/Receitas_1.css">
+    <link rel="stylesheet" href="../static/receitas_2.css">
+    <meta charset="UTF-8">
+    <title>BASE</title>
+</head>
+<body>
+<header>
+    <div class="logo">SaborTech</div>
+    <nav>
+        <a href="{{url_for('post_receitas')}}">Cadastro de novas receitas</a>
+        <a href="{{url_for('post_ingrediente')}}">Cadastro de ingredientes</a>
+        <a href="{{url_for('post_receitas')}}">Contato</a>
+        <a href="{{url_for('home')}}">Home</a>
+
+    </nav>
+    <div class="search-container">
+        <input type="text" placeholder="Buscar receitas..."/>
+        <button>Buscar</button>
+    </div>
+</header>
+
+{% block conteudo %}
+
+<section id="home">
+    <h2 class="section-title">Cadastro de novas receitas</h2>
+    <div class="destaques">
+{% endblock conteudo %}
+    </body>
+</html>

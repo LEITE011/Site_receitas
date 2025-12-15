@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+
+{% block conteudo %}
+
+<form>
+  <table>
+    <thead>
+      <tr>
+        <th>titulo</th>
+        <th>descricao</th>
+        <th>tempo_preparo_min</th>
+        <th>dificuldade</th>
+        <th>custo</th>
+      </tr>
+    </thead>
+    <tbody>
+
+
+    <tr>
+    <td><label >
+        titulo:
+        <input type="text" name="titulo">
+    </label></td>
+    <td><label>
+        descricao:
+        <input type="text" name="descricao">
+    </label></td>
+    <td><label>
+        tempo_preparo_min:
+        <input type="text" name="tempo_preparo_min">
+    </label></td>
+    <td><label>
+        dificuldade:
+        <input type="text" name="descricao">
+    </label></td>
+    <td><label>
+        custo:
+        <input type="text" name="custo">
+    </label></td>
+
+    </tr>
+    </tbody>
+  </table>
+
+    <button type="submit">
+        SALVAR
+    </button>
+    <button type="reset">
+        APAGAR
+    </button>
+
+</form>
+{% endblock conteudo %}
